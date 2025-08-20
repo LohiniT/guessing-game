@@ -1,5 +1,5 @@
 # Guessing Game Project
 
-This is a simple Bash guessing game. The program asks the user to guess how many files are in the current directory and gives hints until the correct answer is guessed.
+Generated on: Wed Aug 20 14:14:52 IST 2025
 
-Created on: 2025-08-20
+Number of lines in guessinggame.sh: 19
