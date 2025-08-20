@@ -1,12 +1,3 @@
-#!/bin/bash
-
-# -----------------------------
-# Guessing Game Script
-# -----------------------------
-# This script asks the user to guess the number of files
-# in the current directory until the correct number is guessed.
-
-# Function to count files in the current directory
 get_file_count() {
     ls -1 | wc -l
 }
@@ -36,9 +27,12 @@ give_hint() {
 }
 
 # Start of the game
-echo "Welcome to the Guessing Game!"
+echo "==============================="
+echo "   Welcome to the Guessing Game"
+echo "==============================="
 echo "Try to guess how many files are in the current directory."
 
+# Initialize variables
 file_count=$(get_file_count)
 user_guess=0
 
